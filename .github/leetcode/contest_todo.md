@@ -4,8 +4,8 @@
 
 ## 📊 总统计
 
-- 待完成比赛：**103** 场
-- 待完成题目：**177** 道
+- 待完成比赛：**104** 场
+- 待完成题目：**181** 道
 
 ## 📋 难度等级说明
 
@@ -919,4 +919,15 @@
 - 🍰 **Problem B** | Rating: **1369** | 难度: Easy
 - 🍰 **Problem C** | Rating: **1848** | 难度: Easy
 - 🛀 **Problem D** | Rating: **2020** | 难度: Medium
+
+### 🏆 weekly-contest-531
+
+🔗 比赛链接：[https://leetcode.cn/contest/weekly-contest-531/](https://leetcode.cn/contest/weekly-contest-531/)
+
+#### 📝 题目列表
+
+- 🔹 **Problem A** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem B** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem C** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem D** | Rating: 未知 | 难度: 待评估
 
