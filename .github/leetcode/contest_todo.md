@@ -339,10 +339,10 @@
 
 #### 📝 题目列表
 
-- 🔹 **Problem A** | Rating: 未知 | 难度: 待评估
-- 🔹 **Problem B** | Rating: 未知 | 难度: 待评估
-- 🔹 **Problem C** | Rating: 未知 | 难度: 待评估
-- 🔹 **Problem D** | Rating: 未知 | 难度: 待评估
+- 🍰 **Problem A** | Rating: **1409** | 难度: Easy
+- 🍰 **Problem B** | Rating: **1483** | 难度: Easy
+- 🍰 **Problem C** | Rating: **1866** | 难度: Easy
+- 🛀 **Problem D** | Rating: **2118** | 难度: Medium
 
 ### 🏆 weekly-contest-408
 
@@ -926,8 +926,8 @@
 
 #### 📝 题目列表
 
-- 🔹 **Problem A** | Rating: 未知 | 难度: 待评估
-- 🔹 **Problem B** | Rating: 未知 | 难度: 待评估
-- 🔹 **Problem C** | Rating: 未知 | 难度: 待评估
-- 🔹 **Problem D** | Rating: 未知 | 难度: 待评估
+- 🍰 **Problem A** | Rating: **1298** | 难度: Easy
+- 🍰 **Problem B** | Rating: **1619** | 难度: Easy
+- 🍰 **Problem C** | Rating: **1762** | 难度: Easy
+- 🛀 **Problem D** | Rating: **2103** | 难度: Medium
 
