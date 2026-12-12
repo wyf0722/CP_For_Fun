@@ -4,8 +4,8 @@
 
 ## 📊 总统计
 
-- 待完成比赛：**101** 场
-- 待完成题目：**169** 道
+- 待完成比赛：**104** 场
+- 待完成题目：**181** 道
 
 ## 📋 难度等级说明
 
@@ -325,6 +325,17 @@
 ### 🏆 biweekly-contest-196
 
 🔗 比赛链接：[https://leetcode.cn/contest/biweekly-contest-196/](https://leetcode.cn/contest/biweekly-contest-196/)
+
+#### 📝 题目列表
+
+- 🍰 **Problem A** | Rating: **1428** | 难度: Easy
+- 🍰 **Problem B** | Rating: **1462** | 难度: Easy
+- 🛀 **Problem C** | Rating: **2035** | 难度: Medium
+- 🚬 **Problem D** | Rating: **2270** | 难度: Hard
+
+### 🏆 biweekly-contest-197
+
+🔗 比赛链接：[https://leetcode.cn/contest/biweekly-contest-197/](https://leetcode.cn/contest/biweekly-contest-197/)
 
 #### 📝 题目列表
 
@@ -890,6 +901,28 @@
 ### 🏆 weekly-contest-529
 
 🔗 比赛链接：[https://leetcode.cn/contest/weekly-contest-529/](https://leetcode.cn/contest/weekly-contest-529/)
+
+#### 📝 题目列表
+
+- 🍰 **Problem A** | Rating: **1266** | 难度: Easy
+- 🍰 **Problem B** | Rating: **1566** | 难度: Easy
+- 🍰 **Problem C** | Rating: **1849** | 难度: Easy
+- 🛀 **Problem D** | Rating: **2020** | 难度: Medium
+
+### 🏆 weekly-contest-530
+
+🔗 比赛链接：[https://leetcode.cn/contest/weekly-contest-530/](https://leetcode.cn/contest/weekly-contest-530/)
+
+#### 📝 题目列表
+
+- 🍰 **Problem A** | Rating: **1266** | 难度: Easy
+- 🍰 **Problem B** | Rating: **1369** | 难度: Easy
+- 🍰 **Problem C** | Rating: **1848** | 难度: Easy
+- 🛀 **Problem D** | Rating: **2020** | 难度: Medium
+
+### 🏆 weekly-contest-531
+
+🔗 比赛链接：[https://leetcode.cn/contest/weekly-contest-531/](https://leetcode.cn/contest/weekly-contest-531/)
 
 #### 📝 题目列表
 
