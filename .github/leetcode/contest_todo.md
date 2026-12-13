@@ -4,8 +4,8 @@
 
 ## 📊 总统计
 
-- 待完成比赛：**104** 场
-- 待完成题目：**181** 道
+- 待完成比赛：**105** 场
+- 待完成题目：**185** 道
 
 ## 📋 难度等级说明
 
@@ -930,4 +930,15 @@
 - 🍰 **Problem B** | Rating: **1619** | 难度: Easy
 - 🍰 **Problem C** | Rating: **1762** | 难度: Easy
 - 🛀 **Problem D** | Rating: **2103** | 难度: Medium
+
+### 🏆 weekly-contest-532
+
+🔗 比赛链接：[https://leetcode.cn/contest/weekly-contest-532/](https://leetcode.cn/contest/weekly-contest-532/)
+
+#### 📝 题目列表
+
+- 🔹 **Problem A** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem B** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem C** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem D** | Rating: 未知 | 难度: 待评估
 
