@@ -8228,6 +8228,17 @@
         "ContestID_zh": "第 101 场周赛"
     },
     {
+        "Rating": 1989.2074977633,
+        "ID": 4142,
+        "Title": "Smallest Balanced Split Queries",
+        "TitleZH": "最小平衡分割点",
+        "TitleSlug": "smallest-balanced-split-queries",
+        "ContestSlug": "weekly-contest-532",
+        "ProblemIndex": "Q4",
+        "ContestID_en": "Weekly Contest 532",
+        "ContestID_zh": "第 532 场周赛"
+    },
+    {
         "Rating": 1988.743190047,
         "ID": 2768,
         "Title": "Number of Black Blocks",
@@ -13255,6 +13266,17 @@
         "ContestID_zh": "第 128 场周赛"
     },
     {
+        "Rating": 1725.3282023958,
+        "ID": 4141,
+        "Title": "Longest Subsequence With Prime Differences II",
+        "TitleZH": "质数差的最长子序列 II",
+        "TitleSlug": "longest-subsequence-with-prime-differences-ii",
+        "ContestSlug": "weekly-contest-532",
+        "ProblemIndex": "Q3",
+        "ContestID_en": "Weekly Contest 532",
+        "ContestID_zh": "第 532 场周赛"
+    },
+    {
         "Rating": 1725.2721958375,
         "ID": 3820,
         "Title": "Pythagorean Distance Nodes in a Tree",
@@ -18049,6 +18071,17 @@
         "ProblemIndex": "Q3",
         "ContestID_en": "Biweekly Contest 22",
         "ContestID_zh": "第 22 场双周赛"
+    },
+    {
+        "Rating": 1506.8956059577,
+        "ID": 4140,
+        "Title": "Count Pairs With Equal Digit Sum and Index Gap",
+        "TitleZH": "统计数位和相等且满足下标间距的数对",
+        "TitleSlug": "count-pairs-with-equal-digit-sum-and-index-gap",
+        "ContestSlug": "weekly-contest-532",
+        "ProblemIndex": "Q2",
+        "ContestID_en": "Weekly Contest 532",
+        "ContestID_zh": "第 532 场周赛"
     },
     {
         "Rating": 1506.7234154594,
@@ -22889,6 +22922,17 @@
         "ProblemIndex": "Q2",
         "ContestID_en": "Weekly Contest 192",
         "ContestID_zh": "第 192 场周赛"
+    },
+    {
+        "Rating": 1331.9218157867,
+        "ID": 4139,
+        "Title": "Longest Subsequence With Prime Differences I",
+        "TitleZH": "质数差的最长子序列 I",
+        "TitleSlug": "longest-subsequence-with-prime-differences-i",
+        "ContestSlug": "weekly-contest-532",
+        "ProblemIndex": "Q1",
+        "ContestID_en": "Weekly Contest 532",
+        "ContestID_zh": "第 532 场周赛"
     },
     {
         "Rating": 1331.5287857686,
