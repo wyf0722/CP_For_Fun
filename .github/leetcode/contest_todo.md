@@ -4,8 +4,8 @@
 
 ## 📊 总统计
 
-- 待完成比赛：**106** 场
-- 待完成题目：**189** 道
+- 待完成比赛：**107** 场
+- 待完成题目：**193** 道
 
 ## 📋 难度等级说明
 
@@ -952,4 +952,15 @@
 - 🍰 **Problem B** | Rating: **1507** | 难度: Easy
 - 🍰 **Problem C** | Rating: **1725** | 难度: Easy
 - 🍰 **Problem D** | Rating: **1989** | 难度: Easy
+
+### 🏆 weekly-contest-533
+
+🔗 比赛链接：[https://leetcode.cn/contest/weekly-contest-533/](https://leetcode.cn/contest/weekly-contest-533/)
+
+#### 📝 题目列表
+
+- 🔹 **Problem A** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem B** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem C** | Rating: 未知 | 难度: 待评估
+- 🔹 **Problem D** | Rating: 未知 | 难度: 待评估
 
