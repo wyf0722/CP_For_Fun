@@ -2486,6 +2486,17 @@
         "ContestID_zh": "第 421 场周赛"
     },
     {
+        "Rating": 2401.1952290175,
+        "ID": 4151,
+        "Title": "Sum of Subarray Extremum Ratios IV",
+        "TitleZH": "子数组极值比之和 IV",
+        "TitleSlug": "sum-of-subarray-extremum-ratios-iv",
+        "ContestSlug": "weekly-contest-533",
+        "ProblemIndex": "Q4",
+        "ContestID_en": "Weekly Contest 533",
+        "ContestID_zh": "第 533 场周赛"
+    },
+    {
         "Rating": 2399.5729141925,
         "ID": 920,
         "Title": "Number of Music Playlists",
@@ -3166,6 +3177,17 @@
         "ProblemIndex": "Q4",
         "ContestID_en": "Biweekly Contest 77",
         "ContestID_zh": "第 77 场双周赛"
+    },
+    {
+        "Rating": 2345.6385268937,
+        "ID": 4147,
+        "Title": "Sum of Subarray Extremum Ratios II",
+        "TitleZH": "子数组极值比之和 II",
+        "TitleSlug": "sum-of-subarray-extremum-ratios-ii",
+        "ContestSlug": "biweekly-contest-198",
+        "ProblemIndex": "Q4",
+        "ContestID_en": "Biweekly Contest 198",
+        "ContestID_zh": "第 198 场双周赛"
     },
     {
         "Rating": 2345.3418191684,
@@ -10362,6 +10384,17 @@
         "ContestID_zh": "第 60 场双周赛"
     },
     {
+        "Rating": 1861.3384188166,
+        "ID": 4146,
+        "Title": "Maximum Score With Switching and Decay Penalties I",
+        "TitleZH": "切换和衰减惩罚下的最大得分 I",
+        "TitleSlug": "maximum-score-with-switching-and-decay-penalties-i",
+        "ContestSlug": "biweekly-contest-198",
+        "ProblemIndex": "Q3",
+        "ContestID_en": "Biweekly Contest 198",
+        "ContestID_zh": "第 198 场双周赛"
+    },
+    {
         "Rating": 1860.742934291,
         "ID": 1996,
         "Title": "The Number of Weak Characters in the Game",
@@ -13935,6 +13968,17 @@
         "ProblemIndex": "Q2",
         "ContestID_en": "Weekly Contest 492",
         "ContestID_zh": "第 492 场周赛"
+    },
+    {
+        "Rating": 1697.2527237485,
+        "ID": 4150,
+        "Title": "Count Good Arrays",
+        "TitleZH": "统计好数组的数目",
+        "TitleSlug": "count-good-arrays",
+        "ContestSlug": "weekly-contest-533",
+        "ProblemIndex": "Q3",
+        "ContestID_en": "Weekly Contest 533",
+        "ContestID_zh": "第 533 场周赛"
     },
     {
         "Rating": 1697.2356875149,
@@ -17743,6 +17787,17 @@
         "ContestID_zh": "第 398 场周赛"
     },
     {
+        "Rating": 1522.1529003975,
+        "ID": 4149,
+        "Title": "Sum of Subarray Extremum Ratios III",
+        "TitleZH": "子数组极值比之和 III",
+        "TitleSlug": "sum-of-subarray-extremum-ratios-iii",
+        "ContestSlug": "weekly-contest-533",
+        "ProblemIndex": "Q2",
+        "ContestID_en": "Weekly Contest 533",
+        "ContestID_zh": "第 533 场周赛"
+    },
+    {
         "Rating": 1521.9977490324,
         "ID": 1615,
         "Title": "Maximal Network Rank",
@@ -18093,6 +18148,17 @@
         "ProblemIndex": "Q2",
         "ContestID_en": "Weekly Contest 450",
         "ContestID_zh": "第 450 场周赛"
+    },
+    {
+        "Rating": 1506.6918993189,
+        "ID": 4145,
+        "Title": "Count Subarrays With Exactly Two Equal Endpoints",
+        "TitleZH": "统计恰好两端等值子数组数目",
+        "TitleSlug": "count-subarrays-with-exactly-two-equal-endpoints",
+        "ContestSlug": "biweekly-contest-198",
+        "ProblemIndex": "Q2",
+        "ContestID_en": "Biweekly Contest 198",
+        "ContestID_zh": "第 198 场双周赛"
     },
     {
         "Rating": 1506.3168035867,
@@ -19292,6 +19358,17 @@
         "ProblemIndex": "Q1",
         "ContestID_en": "Weekly Contest 270",
         "ContestID_zh": "第 270 场周赛"
+    },
+    {
+        "Rating": 1454.6464263576,
+        "ID": 4144,
+        "Title": "Sum of Subarray Extremum Ratios I",
+        "TitleZH": "子数组极值比之和 I",
+        "TitleSlug": "sum-of-subarray-extremum-ratios-i",
+        "ContestSlug": "biweekly-contest-198",
+        "ProblemIndex": "Q1",
+        "ContestID_en": "Biweekly Contest 198",
+        "ContestID_zh": "第 198 场双周赛"
     },
     {
         "Rating": 1454.5942017003,
@@ -23703,6 +23780,17 @@
         "ProblemIndex": "Q1",
         "ContestID_en": "Biweekly Contest 160",
         "ContestID_zh": "第 160 场双周赛"
+    },
+    {
+        "Rating": 1305.0126654907,
+        "ID": 4148,
+        "Title": "Total Character Score",
+        "TitleZH": "字符总分",
+        "TitleSlug": "total-character-score",
+        "ContestSlug": "weekly-contest-533",
+        "ProblemIndex": "Q1",
+        "ContestID_en": "Weekly Contest 533",
+        "ContestID_zh": "第 533 场周赛"
     },
     {
         "Rating": 1304.1180812515,
